@@ -17,3 +17,5 @@ NeoLottie is in development. The first release will be published here.
 When released: `Swift Package Manager: https://github.com/lottieflex/neolottie-ios`
 
 © LottieFlex · [lottieflex.com](https://lottieflex.com/) · MIT License
+
+The LottieFlex and NeoLottie names and logos belong to LottieFlex. The MIT License covers the code only, not the names or logos.
